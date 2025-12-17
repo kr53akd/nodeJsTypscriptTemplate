@@ -4,9 +4,9 @@ import { PrismaClient } from '../generated/prisma/client';
 
 const adapter = new PrismaMariaDb({
     host: "localhost",
-    user: "root",
+    user: "desidu",
     password:"1234",
-    database:"milk",
+    database:"desidu",
     connectionLimit: 5
 });
 
