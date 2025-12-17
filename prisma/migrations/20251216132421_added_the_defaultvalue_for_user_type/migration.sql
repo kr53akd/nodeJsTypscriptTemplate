@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE `user` MODIFY `userType` INTEGER NOT NULL DEFAULT 3;
