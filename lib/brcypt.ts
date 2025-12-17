@@ -5,7 +5,7 @@ export const hashPassword = async(value: string)=>{
     return hashedPassword;
 };
 
-export const verifyPassword = async(enteredPasswrod:string, storedPassword:string)=>{
-    const checkPassword = await bcrypt.compare(enteredPasswrod, storedPassword);
+export const verifyPassword = async(enteredPassword:string, storedPassword:string)=>{
+    const checkPassword = await bcrypt.compare(enteredPassword, storedPassword);
     return checkPassword
 }
